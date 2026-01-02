@@ -1,0 +1,13 @@
+.todo{
+  height: 100vh;
+  width: 100vw;
+  /* background-color: aqua; */
+}
+.page{
+  background-image: url(/sr/assets/page.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+input:focus{
+  outline: 1px solid black;
+}
